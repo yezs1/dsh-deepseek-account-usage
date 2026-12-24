@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DeepSeek account usage for DSH",
+    "zh": "DeepSeek 平台用量插件"
+  },
+  "description": {
+    "en": "Community plugin index for DeepSeek platform account usage in DeepSeek Harness.",
+    "zh": "DeepSeek Harness 社区插件索引：DeepSeek 平台账户用量、按 API Key 筛选、会话费用估算和中文 Token 单位。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-deepseek-account-usage",
+      "title": {
+        "en": "DeepSeek platform usage",
+        "zh": "DeepSeek 平台用量"
+      },
+      "description": {
+        "en": "Shows DeepSeek platform account token usage and cost beside the composer, with an API Key filter, a live session cost estimate, and Chinese units (万 / 亿) by default.",
+        "zh": "在会话输入框下方显示 DeepSeek 平台账户的 Token 与费用，支持按 API Key 筛选、当前对话人民币估算和默认中文 Token 单位，并可查看平台用量页。"
+      },
+      "icon": "icon.svg",
+      "author": "yezs1",
+      "homepage": "https://github.com/yezs1/dsh-deepseek-account-usage#readme",
+      "repository": {
+        "url": "https://github.com/yezs1/dsh-deepseek-account-usage"
+      },
+      "versions": [
+        {
+          "version": "1.1.1",
+          "publishTimestamp": 1798127007,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yezs1/dsh-deepseek-account-usage",
+            "commit": "06f5ccb3d80f3b1e91a97dcdc822e6c1f8749d63"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}
