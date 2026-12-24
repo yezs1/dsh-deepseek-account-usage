@@ -32,7 +32,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/yezs1/dsh-deepseek-account-usage",
-            "commit": "06f5ccb3d80f3b1e91a97dcdc822e6c1f8749d63"
+            "commit": "54804734b10558abbf12521d1e125014113de45a"
           },
           "engines": {
             "dsh": "^0.3.0-rc.5"
