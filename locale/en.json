@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek platform usage",
+    "description": "Adds an estimated cost for this conversation and today's token count and cost for your DeepSeek platform account beside the composer. Click the account reading to filter by API Key, see this month's usage, balance, a cache breakdown, and a link to platform.deepseek.com/usage. Chinese units (万 / 亿) are the default; Settings → DeepSeek usage switches to K / M / B. Reuses DSH's DeepSeek account sign-in, with no API key or manual platform token. Account data comes from internal Platform endpoints (not a public contract) and can lag; the session cost is an estimate from official rates, not a bill."
+  }
+}

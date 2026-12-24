@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek 平台用量",
+    "description": "在输入框下方显示当前对话的估算费用与 DeepSeek 平台账户今日 Token / 费用；点击账户用量可按 API Key 筛选，查看本月用量、余额、缓存命中拆分并打开 platform.deepseek.com/usage。默认用中文单位（万 / 亿），可在「设置 → DeepSeek 用量」切换 K / M / B。复用 DSH 已登录的 DeepSeek 账号，无需 API Key 或手动平台 Token。账户数据来自平台内部用量接口（非公开契约），可能有延迟；会话费用按官方价目估算，不是账单。"
+  }
+}

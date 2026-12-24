@@ -1,0 +1,3 @@
+- insert:
+    - id: deepseek-account-usage
+      name: 'dsh-deepseek-account-usage'

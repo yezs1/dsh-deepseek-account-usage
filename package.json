@@ -1,0 +1,57 @@
+{
+  "name": "dsh-deepseek-account-usage",
+  "version": "1.1.1",
+  "description": "Show DeepSeek platform account usage and balance beside the composer.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "usage",
+    "token-usage",
+    "balance"
+  ],
+  "homepage": "https://github.com/yezs1/dsh-deepseek-account-usage#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yezs1/dsh-deepseek-account-usage.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yezs1/dsh-deepseek-account-usage/issues"
+  },
+  "author": "yezs1",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "index.json"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "license": "MIT"
+}
