@@ -1,5 +1,7 @@
 # DeepSeek 平台用量
 
+[English](README.en.md) | 中文
+
 社区开源插件，不是 DeepSeek 官方出品。
 
 在 DeepSeek Harness 的会话输入框下方增加 DeepSeek 平台账户用量入口和「本会话约 ¥」费用估算，
@@ -15,7 +17,7 @@
 ### 从插件索引安装（推荐）
 
 1. 在 DSH 打开 **插件**，在 **实验性插件** 里打开 **自定义插件索引**。
-2. 打开发 **发现**，点击 **添加索引源**，输入：
+2. 打开 **发现**，点击 **添加索引源**，输入：
 
    ```text
    https://yezs1.github.io/dsh-deepseek-account-usage/index.json
@@ -116,17 +118,6 @@ DeepSeek 官方价目估算：缓存命中 / 缓存未命中 / 输出分别计�
 - `locale/zh.json`、`locale/en.json` — 插件管理器元数据。
 - `icon.svg` — 插件图标。
 
-## English
+## 许可
 
-**DeepSeek platform usage** adds two small readings beside the composer: an estimate of this
-conversation's cost (`Session ≈ ¥…`) and the account's usage today (`Account today 84.07M · ¥…`),
-with Chinese units (万 / 亿) by default. The account reading opens a panel with an API Key filter,
-today's input/output/cache breakdown, today's and this month's cost, balance, refresh and a link
-to the official usage page. Settings → DeepSeek usage has a switch to use Latin K/M/B units instead.
-
-Account totals come from the same internal Platform endpoints that back
-`platform.deepseek.com/usage`; the filter uses the platform's API Key tracking ids. The session
-cost is a local estimate from DSH's `tokenUsage` projection and the current model's official
-rates (off-peak/peak, with the 2026 CN holiday list), not a bill. The session grant and raw
-Platform data stay in the Host; the browser receives only the aggregate and sanitized Key
-metadata. The Platform endpoints are not a public contract and may change.
+MIT — see [LICENSE](LICENSE).

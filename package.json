@@ -35,6 +35,7 @@
     "locale",
     "icon.svg",
     "README.md",
+    "README.en.md",
     "LICENSE",
     "index.json"
   ],
